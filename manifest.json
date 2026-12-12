@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Árvore Elétrica — Palazzo Silvia Diniz",
+  "short_name": "Árvore Silvia",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d5eeeb",
+  "theme_color": "#006e68",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
